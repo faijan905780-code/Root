@@ -1,2 +1,2 @@
 # Root
-My Game for play store publishiing and add the ads in game
+google.com, pub-9426842452721182, DIRECT, f08c47fec0942fa0
